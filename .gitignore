@@ -1,0 +1,58 @@
+# ================================
+# General
+# ================================
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# ================================
+# VS Code / IDE
+# ================================
+.vscode/
+.idea/
+*.iml
+
+# ================================
+# Git
+# ================================
+.git/
+.gitignore~
+
+# ================================
+# Backend (Spring Boot / Java)
+# ================================
+backend/target/
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# Environment & secrets
+backend/application.properties
+backend/application.yml
+backend/.env
+
+# ================================
+# Frontend (React / Vite)
+# ================================
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+frontend/.vite/
+
+# ================================
+# Uploads / Storage
+# ================================
+cloudinary/
+data/
+uploads/
+static/uploads/
+
+# ================================
+# OS specific
+# ================================
+*.swp
+*.swo
